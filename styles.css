@@ -1,0 +1,304 @@
+:root{
+    --bg-light: rgb(253, 240, 213);
+    --bg-dark: rgb(0, 48, 73);
+    font-size: 16px;
+}
+
+body{
+    position: relative;
+    background: var(--bg-light);
+    color: var(--bg-dark);
+    font-family: "Special Gothic Condensed One", sans-serif;
+}
+
+.dark-mode{
+    background: var(--bg-dark);
+    color: var(--bg-light)
+}
+
+.mynav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 30px auto;
+    border-bottom: 2px solid var(--bg-dark);
+    padding-bottom: 15px;
+    padding-top: 15px;
+    font-size: 1.1rem;
+
+}
+
+.otherNav{
+    width: 80%;
+    margin: 20px auto;
+}
+
+.nav-link{
+    color: var(--bg-dark);
+    font-size: 1.3rem;
+}
+
+.dark-mode .nav-link{
+    color: var(--bg-light);
+}
+
+
+.dark-mode .mynav{
+    border-bottom: 2px solid var(--bg-light);
+}
+
+.nav-buttons{
+    background: var(--bg-light);
+    color: var(--bg-dark);
+    padding: 9px 11px;
+    border: 1px solid var(--bg-dark);
+    border-radius: 8px;
+}
+
+.login{
+    margin-top: 50px;
+    font-size: 1.8rem;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.login-img{
+    width: 30%;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.allBtns{
+    background: var(--bg-dark);
+    color: var(--bg-light);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 1.5rem;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.dark-mode .allBtns{
+    background: var(--bg-light);
+    color: var(--bg-dark);
+}
+
+#profile-pic img{
+    width:20%;
+    border-radius: 50%;
+    border: 2px solid var(--bg-dark);
+}
+
+.dark-mode #profile-pic img {
+    border: 2px solid var(--bg-light);
+}
+
+#search-input{
+    display: block;
+    width: 60%;
+    margin: 30px auto;
+    padding: 10px;
+    font-size: 1.2rem;
+    border: 2px solid var(--bg-dark);
+    border-radius: 8px;
+}
+
+#book-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.card button{
+    background: var(--bg-dark);
+    color: var(--bg-light);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 7px;
+    font-size: 1rem;
+}
+
+.dark-mode .card{
+    background: var(--bg-light);
+    color: var(--bg-dark);
+}
+
+#favorite-book-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.add-book-form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 50%;
+    margin: 30px auto;
+}
+
+.form-label{
+    font-size: 1.5rem;
+}
+
+#each-book{
+    display: flex;
+    justify-content: space-around;
+}
+
+.star{
+    color: gold;
+    font-size: 1.8rem;
+}
+
+.card-img-top{
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-btn{
+    margin-bottom: 10px;
+}
+
+.myfooter{
+    text-align: center;
+    font-size: 1rem;
+    margin-top: 20px;
+    margin-bottom: 20px
+}
+
+.about{
+    width: 80%;
+    margin: 30px auto;
+    font-size: 1.3rem;
+}
+
+.form-select{
+    margin-left: 20px;
+}
+
+@media (max-width: 600px) {
+
+   .login-img{
+    display: none !important;
+  }
+
+  .upBtns {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 10px !important;
+  }
+
+  header, nav, .mynav {
+    flex-direction: column !important;
+    text-align: center !important;
+    gap: 10px !important;
+  }
+
+  .nav-buttons {
+    width: 100% !important;
+    margin: 5px 0 !important;
+  }
+
+  .otherNav {
+    width: 90% !important;
+  }
+
+  main, .container, .content {
+    padding: 10px !important;
+    margin: 0 !important;
+  }
+
+  form, input, select, button, textarea {
+    width: 80% !important;
+    margin: auto !important;
+    font-size: 1rem !important;
+  }
+
+  .card, .book-card, .favorite-card {
+    width: 80% !important;
+    margin: 10px 0 !important;
+    height: 30% !important;
+  }
+
+  .card-body{
+    font-size: 1.5rem !important;
+  }
+
+
+
+  .card-btn{
+    margin-bottom: 10px !important;
+  }
+
+  img {
+    max-width: 100% !important;
+    height: 50% !important;
+  }
+
+  h1{
+    font-size: 2rem !important;
+  }
+
+  h2, h3 {
+    font-size: 1.7rem !important;
+  }
+
+
+  .grid, .book-list, .favorites-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 15px !important;
+  }
+}
+
+/* Tablet responsiveness (601px–900px) */
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .login-img{
+    display: none !important;
+  }
+
+ 
+
+  header, nav, .mynav {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 15px !important;
+  }
+
+  .nav-buttons {
+    padding: 10px 16px !important;
+    font-size: 1.05rem !important;
+  }
+
+  .container, .content {
+    max-width: 90% !important;
+    margin: auto !important;
+  }
+
+  .grid, .book-list, .favorites-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 20px !important;
+  }
+
+  .card, .book-card, .favorite-card {
+    margin: auto !important;
+    width: 90% !important;
+  }
+
+  form {
+    width: 80% !important;
+    margin: auto !important;
+  }
+}
